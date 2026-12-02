@@ -1,4 +1,4 @@
-# Metalgenomic · plantillas Elementor (v19)
+# Metalgenomic · plantillas Elementor (v20)
 
 **Guía completa paso a paso: [`PASOS.md`](PASOS.md).**
 
@@ -6,9 +6,10 @@
 
 | Archivo | Qué es |
 |---|---|
-| `metalgenomic-landing-elementor-pro-v19.json` | Landing completa con la auditoría responsive: botón de agenda en la portada y botón flotante, letra mínima de 12 px y toques de 44 px. **Usar esta.** |
-| `html/metalgenomic-landing-v19.html` | La misma landing como página HTML completa (se abre en el navegador). |
-| `html/metalgenomic-landing-v19-widget.html` | El código para pegar en un widget HTML de Elementor. |
+| `metalgenomic-landing-elementor-pro-v20.json` | Landing completa: CSS en una sola hoja, 3D más liviano (nitidez 1,5× en celular, memoria liberada), formulario sin redirección automática y servicios alineados con el JSON-LD. **Usar esta.** |
+| `html/metalgenomic-landing-v20.html` | La misma landing como página HTML completa (se abre en el navegador). |
+| `html/metalgenomic-landing-v20-widget.html` | El código para pegar en un widget HTML de Elementor. |
+| `metalgenomic-landing-elementor-pro-v19.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v18.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v17.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v16.json` | Versión anterior. |
