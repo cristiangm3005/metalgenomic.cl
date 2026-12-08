@@ -1,4 +1,4 @@
-# Metalgenomic · plantillas Elementor (v20)
+# Metalgenomic · plantillas Elementor (v21)
 
 **Guía completa paso a paso: [`PASOS.md`](PASOS.md).**
 
@@ -6,9 +6,11 @@
 
 | Archivo | Qué es |
 |---|---|
-| `metalgenomic-landing-elementor-pro-v20.json` | Landing completa: CSS en una sola hoja, 3D más liviano (nitidez 1,5× en celular, memoria liberada), formulario sin redirección automática y servicios alineados con el JSON-LD. **Usar esta.** |
-| `html/metalgenomic-landing-v20.html` | La misma landing como página HTML completa (se abre en el navegador). |
-| `html/metalgenomic-landing-v20-widget.html` | El código para pegar en un widget HTML de Elementor. |
+| `metalgenomic-landing-elementor-pro-v21.json` | Landing completa con el celular corregido: la etiqueta 3D de «Territorio» ya no tapa el título, las barras de «Cátodo» no cubren textos ni botones, el párrafo de «Biolixiviación» se ve completo y los textos sobre el 3D cumplen contraste AA. Escritorio y tablet quedan igual que v20. **Usar esta.** |
+| `html/metalgenomic-landing-v21.html` | La misma landing como página HTML completa (se abre en el navegador). |
+| `html/metalgenomic-landing-v21-widget.html` | El código para pegar en un widget HTML de Elementor. |
+| `html/v21-antes-despues-390x664.png` | Capturas antes/después en celular (390×664) de Territorio, Biolixiviación y Cátodo. |
+| `metalgenomic-landing-elementor-pro-v20.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v19.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v18.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v17.json` | Versión anterior. |
