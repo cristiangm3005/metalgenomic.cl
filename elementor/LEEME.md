@@ -1,4 +1,4 @@
-# Metalgenomic · plantillas Elementor (v21)
+# Metalgenomic · plantillas Elementor (v22)
 
 **Guía completa paso a paso: [`PASOS.md`](PASOS.md).**
 
@@ -6,10 +6,11 @@
 
 | Archivo | Qué es |
 |---|---|
-| `metalgenomic-landing-elementor-pro-v21.json` | Landing completa con el celular corregido: la etiqueta 3D de «Territorio» ya no tapa el título, las barras de «Cátodo» no cubren textos ni botones, el párrafo de «Biolixiviación» se ve completo y los textos sobre el 3D cumplen contraste AA. Escritorio y tablet quedan igual que v20. **Usar esta.** |
-| `html/metalgenomic-landing-v21.html` | La misma landing como página HTML completa (se abre en el navegador). |
-| `html/metalgenomic-landing-v21-widget.html` | El código para pegar en un widget HTML de Elementor. |
-| `html/v21-antes-despues-390x664.png` | Capturas antes/después en celular (390×664) de Territorio, Biolixiviación y Cátodo. |
+| `metalgenomic-landing-elementor-pro-v22.json` | Versión final: portada fotográfica de la nave de electroobtención, botones «Agendar diagnóstico» subrayados, planta BIM tipo plano técnico (grilla, cotas y rótulos reales), en celular el proceso arriba y el texto abajo (pilas, flotación con KPIs y nave EW), velo limpio que empieza justo sobre el texto y tarjetas del contacto sin texto desbordado. **Usar esta.** |
+| `html/metalgenomic-landing-v22.html` | La misma landing como página HTML completa (se abre en el navegador). |
+| `html/metalgenomic-landing-v22-widget.html` | El código para pegar en un widget HTML de Elementor. |
+| `html/v22-antes-despues-390x664.jpg` | Capturas antes/después en celular (390×664): portada, BIM, biolixiviación, mantenimiento, nave EW y contacto. |
+| `metalgenomic-landing-elementor-pro-v21.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v20.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v19.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v18.json` | Versión anterior. |
