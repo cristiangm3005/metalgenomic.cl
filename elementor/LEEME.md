@@ -1,4 +1,4 @@
-# Metalgenomic · plantillas Elementor (v22)
+# Metalgenomic · plantillas Elementor (v23)
 
 **Guía completa paso a paso: [`PASOS.md`](PASOS.md).**
 
@@ -6,10 +6,11 @@
 
 | Archivo | Qué es |
 |---|---|
-| `metalgenomic-landing-elementor-pro-v22.json` | Versión final: portada fotográfica de la nave de electroobtención, botones «Agendar diagnóstico» subrayados, planta BIM tipo plano técnico (grilla, cotas y rótulos reales), en celular el proceso arriba y el texto abajo (pilas, flotación con KPIs y nave EW), velo limpio que empieza justo sobre el texto y tarjetas del contacto sin texto desbordado. **Usar esta.** |
-| `html/metalgenomic-landing-v22.html` | La misma landing como página HTML completa (se abre en el navegador). |
-| `html/metalgenomic-landing-v22-widget.html` | El código para pegar en un widget HTML de Elementor. |
-| `html/v22-antes-despues-390x664.jpg` | Capturas antes/después en celular (390×664): portada, BIM, biolixiviación, mantenimiento, nave EW y contacto. |
+| `metalgenomic-landing-elementor-pro-v23.json` | Portada nítida y carga más rápida: foto de la nave EW sin texto, reconstruida y ampliada 4x, servida en AVIF/WebP según la pantalla (desde `img/` vía CDN jsDelivr), miniatura instantánea mientras llega, titular que entra de inmediato y motor 3D que arranca antes. Página 31 % más liviana. **Usar esta.** |
+| `html/metalgenomic-landing-v23.html` | La misma landing como página HTML completa (se abre en el navegador). |
+| `html/metalgenomic-landing-v23-widget.html` | El código para pegar en un widget HTML de Elementor. |
+| `img/hero-*.avif`, `img/hero-*.webp` | Fotos de portada (vertical 640/1170/1600 px y horizontal 1280/1920/2560 px). La página las carga desde `cdn.jsdelivr.net/gh/cristiangm3005/metalgenomic.cl@7732e56…/elementor/img/`; si prefieres servirlas desde WordPress, súbelas a Medios y reemplaza esa URL en el widget. No borres ese commit del repositorio. |
+| `metalgenomic-landing-elementor-pro-v22.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v21.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v20.json` | Versión anterior. |
 | `metalgenomic-landing-elementor-pro-v19.json` | Versión anterior. |
